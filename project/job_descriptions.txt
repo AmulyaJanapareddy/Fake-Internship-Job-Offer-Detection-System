@@ -1,0 +1,442 @@
+                                FAKE
+❌ FAKE JOB / INTERNSHIP 1
+Job Title
+
+Software Developer Intern
+
+Company Name
+
+TechVision Solutions
+
+Recruiter Email
+
+techvision.hr@gmail.com
+
+Job Description
+
+TechVision Solutions is offering a 3-month Software Developer Internship with a stipend of ₹25,000 per month. Candidates will work on live projects using Python and Java. No interview is required. Selected candidates will receive an offer letter within 24 hours. To confirm the internship, applicants must pay a refundable registration fee of ₹2,000.
+
+Job Website / Offer Link
+
+https://techvision-internships.com
+
+🚩 Red Flags: Gmail email, no interview, registration fee
+
+❌ FAKE JOB / INTERNSHIP 2
+Job Title
+
+Data Analyst
+
+Company Name
+
+Global Analytics Corp
+
+Recruiter Email
+
+careers@globalanalytics-job.net
+
+Job Description
+
+Global Analytics Corp is hiring Data Analysts for remote work. Freshers are welcome. The salary offered is ₹80,000 per month. Candidates will be selected based on resume screening only. Bank details are required immediately for salary processing.
+
+Job Website / Offer Link
+
+https://globalanalytics-job.net
+
+🚩 Red Flags: Fake domain, unrealistic salary, early bank details request
+
+❌ FAKE JOB / INTERNSHIP 3
+Job Title
+
+Machine Learning Engineer
+
+Company Name
+
+AI Future Labs
+
+Recruiter Email
+
+aifuturelabs.hr@yahoo.com
+
+Job Description
+
+AI Future Labs is hiring Machine Learning Engineers with no prior experience. Candidates will receive ₹1.2 Lakh per month. The company guarantees job placement after a paid training program costing ₹5,000. Interview conducted via WhatsApp chat.
+
+Job Website / Offer Link
+
+https://aifuturelabs-ai.com
+
+🚩 Red Flags: Yahoo email, paid training, WhatsApp interview
+
+❌ FAKE JOB / INTERNSHIP 4
+Job Title
+
+Python Developer
+
+Company Name
+
+CodeCraft Technologies
+
+Recruiter Email
+
+recruitment.codecraft@gmail.com
+
+Job Description
+
+CodeCraft Technologies is offering Python Developer roles for fresh graduates. Work from home opportunity with flexible hours. Candidates will be selected without technical assessment. A security deposit is required before onboarding.
+
+Job Website / Offer Link
+
+https://codecraft-tech.in
+
+🚩 Red Flags: Deposit required, no technical test
+
+❌ FAKE JOB / INTERNSHIP 5
+Job Title
+
+Cyber Security Intern
+
+Company Name
+
+SecureShield Pvt Ltd
+
+Recruiter Email
+
+secureshield.hr@outlook.com
+
+Job Description
+
+SecureShield Pvt Ltd is hiring Cyber Security Interns for a 2-month internship. Interns will receive certificates and guaranteed job offers. Candidates must purchase a cybersecurity toolkit from the company worth ₹3,500.
+
+Job Website / Offer Link
+
+https://secureshield-careers.com
+
+🚩 Red Flags: Outlook email, guaranteed job, forced purchase
+
+❌ FAKE JOB / INTERNSHIP 6
+Job Title
+
+Web Developer
+
+Company Name
+
+WebNova Solutions
+
+Recruiter Email
+
+webnova.jobs@gmail.com
+
+Job Description
+
+WebNova Solutions is hiring Web Developers for remote work. No coding knowledge required. Candidates will receive training after selection. A one-time onboarding fee of ₹1,500 is required to start the job.
+
+Job Website / Offer Link
+
+https://webnova-solutions.net
+
+🚩 Red Flags: No skills required, onboarding fee
+
+❌ FAKE JOB / INTERNSHIP 7
+Job Title
+
+Digital Marketing Executive
+
+Company Name
+
+GrowthSpark Marketing
+
+Recruiter Email
+
+growthsparkteam@yahoo.com
+
+Job Description
+
+GrowthSpark Marketing is offering Digital Marketing roles with unlimited earning potential. Income is commission-based. Candidates must bring two more members to join the company. No formal appointment letter provided.
+
+Job Website / Offer Link
+
+https://growthsparkmarketing.in
+
+🚩 Red Flags: MLM structure, no appointment letter
+
+❌ FAKE JOB / INTERNSHIP 8
+Job Title
+
+Cloud Engineer
+
+Company Name
+
+CloudEdge Networks
+
+Recruiter Email
+
+cloudedge.hr@cloudedge-offers.org
+
+Job Description
+
+CloudEdge Networks is hiring Cloud Engineers for immediate joining. Offer letter will be sent before interview. Candidates must submit Aadhaar, PAN, and bank details to proceed.
+
+Job Website / Offer Link
+
+https://cloudedge-offers.org
+
+🚩 Red Flags: Offer before interview, sensitive data request
+
+❌ FAKE JOB / INTERNSHIP 9
+Job Title
+
+AI Research Intern
+
+Company Name
+
+NextGen AI Hub
+
+Recruiter Email
+
+nextgenaihub@gmail.com
+
+Job Description
+
+NextGen AI Hub is offering AI Research Internships with stipend up to ₹40,000. Selection is first-come, first-served. Candidates must pay ₹2,500 for project access and mentorship.
+
+Job Website / Offer Link
+
+https://nextgenaihub.ai
+
+🚩 Red Flags: Pay-to-join, first-come selection
+
+❌ FAKE JOB / INTERNSHIP 10
+Job Title
+
+Java Developer
+
+Company Name
+
+SoftMatrix Systems
+
+Recruiter Email
+
+softmatrix.hr@gmail.com
+
+Job Description
+
+SoftMatrix Systems is hiring Java Developers for permanent roles. Candidates will be selected without interview. Laptop and ID card will be dispatched after verification fee payment of ₹3,000.
+
+Job Website / Offer Link
+
+https://softmatrixsystems.com
+
+🚩 Red Flags: No interview, verification fee
+
+
+                                     REAL
+✅ REAL JOB 1
+Job Title
+
+Software Engineering Intern
+
+Company Name
+
+Google LLC
+
+Recruiter Email
+
+noreply@google.com
+
+Job Description
+
+Google is hiring Software Engineering Interns to work on real-world engineering problems. Interns will design, develop, test, and maintain scalable software systems. Responsibilities include coding, debugging, and collaborating with cross-functional teams. Candidates must have knowledge of data structures, algorithms, and at least one programming language such as Python, Java, or C++. Selection includes resume screening and technical interviews. No fees are charged at any stage.
+
+Job Website / Offer Link
+
+https://careers.google.com/students/
+
+✅ REAL JOB 2
+Job Title
+
+Data Analyst
+
+Company Name
+
+Tata Consultancy Services (TCS)
+
+Recruiter Email
+
+recruitment@tcs.com
+
+Job Description
+
+TCS is hiring Data Analysts to analyze business data and generate actionable insights. Responsibilities include data cleaning, analysis, reporting, and visualization using tools like SQL, Excel, and Power BI. Candidates go through aptitude tests, technical interviews, and HR discussions. TCS does not request any payment during recruitment.
+
+Job Website / Offer Link
+
+https://www.tcs.com/careers
+
+✅ REAL JOB 3
+Job Title
+
+Python Developer
+
+Company Name
+
+Infosys
+
+Recruiter Email
+
+careers@infosys.com
+
+Job Description
+
+Infosys is seeking Python Developers to develop and maintain enterprise-level applications. The role includes writing efficient code, debugging applications, and collaborating with project teams. Candidates should understand Python frameworks and SDLC concepts. Hiring involves online assessments and technical interviews.
+
+Job Website / Offer Link
+
+https://www.infosys.com/careers
+
+✅ REAL JOB 4
+Job Title
+
+Machine Learning Engineer
+
+Company Name
+
+Microsoft
+
+Recruiter Email
+
+jobs@microsoft.com
+
+Job Description
+
+Microsoft is hiring Machine Learning Engineers to design, build, and deploy machine learning models at scale. Responsibilities include data analysis, model training, and optimization. Candidates are evaluated through coding tests, system design discussions, and technical interviews.
+
+Job Website / Offer Link
+
+https://careers.microsoft.com
+
+✅ REAL JOB 5
+Job Title
+
+Software Tester
+
+Company Name
+
+Wipro
+
+Recruiter Email
+
+talentacquisition@wipro.com
+
+Job Description
+
+Wipro is hiring Software Testers responsible for manual and automated testing of applications. Duties include test case creation, defect tracking, and regression testing. Candidates must understand SDLC and testing methodologies. Selection includes written tests and interviews.
+
+Job Website / Offer Link
+
+https://careers.wipro.com
+
+✅ REAL JOB 6
+Job Title
+
+Frontend Developer
+
+Company Name
+
+Amazon
+
+Recruiter Email
+
+recruiting@amazon.com
+
+Job Description
+
+Amazon is seeking Frontend Developers to build responsive and scalable web interfaces. Responsibilities include UI development using HTML, CSS, JavaScript, and modern frameworks. Candidates undergo multiple technical interviews focusing on coding and system design.
+
+Job Website / Offer Link
+
+https://www.amazon.jobs
+
+✅ REAL JOB 7
+Job Title
+
+Backend Developer
+
+Company Name
+
+Accenture
+
+Recruiter Email
+
+accenturecareers@accenture.com
+
+Job Description
+
+Accenture is hiring Backend Developers to design and implement secure server-side applications. Required skills include Java, Spring Boot, REST APIs, and database systems. Selection involves coding assessments and technical interviews.
+
+Job Website / Offer Link
+
+https://www.accenture.com/careers
+
+✅ REAL JOB 8
+Job Title
+
+Data Scientist
+
+Company Name
+
+IBM
+
+Recruiter Email
+
+careers@ibm.com
+
+Job Description
+
+IBM is seeking Data Scientists to analyze complex datasets and build predictive models. Responsibilities include data exploration, feature engineering, and machine learning model development using Python. Hiring includes technical evaluations and interviews.
+
+Job Website / Offer Link
+
+https://www.ibm.com/careers
+
+✅ REAL JOB 9
+Job Title
+
+DevOps Engineer
+
+Company Name
+
+Capgemini
+
+Recruiter Email
+
+jobs.in@capgemini.com
+
+Job Description
+
+Capgemini is hiring DevOps Engineers to automate CI/CD pipelines and manage cloud infrastructure. Candidates should have experience with Docker, Kubernetes, and cloud platforms. Selection includes technical assessments and interviews.
+
+Job Website / Offer Link
+
+https://www.capgemini.com/careers
+
+✅ REAL JOB 10
+Job Title
+
+AI Engineer
+
+Company Name
+
+NVIDIA
+
+Recruiter Email
+
+universityrecruiting@nvidia.com
+
+Job Description
+
+NVIDIA is hiring AI Engineers to develop deep learning models for applications such as computer vision and natural language processing. Responsibilities include model training, optimization, and deployment using modern AI frameworks. The hiring process includes rigorous technical interviews.
+
+Job Website / Offer Link
+
+https://www.nvidia.com/careers
